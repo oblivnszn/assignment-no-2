@@ -1,0 +1,40 @@
+
+  .circle {
+    height: 500px;
+    width: 500px;
+    width: 500px;
+   top: 50%;
+   left: 50%;
+   border-radius: 50%;
+    background-color: rgb(136, 175, 175);
+  }
+
+  .wrapper {
+    padding: 0 150px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    gap: 5rem;
+
+  }
+
+  h1 {
+    text-align: center;
+  }
+
+  .intro {
+    flex: 30;
+  }
+
+.row {
+    width: 600px;
+    float: left;
+    text-align: none;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+h2 {
+    text-align: center;
+}
